@@ -1,16 +1,16 @@
 # Hi, I'm Jeffrey Adams 👋
-### Cybersecurity Student | Blue Team | SOC Analyst Track | Ghana 🇬🇭
-
+### Cybersecurity Student | Blue Team | SOC & IAM Analyst Track | Ghana 🇬🇭
 ---
 
 ## 👨🏾‍💻 About Me
 
-- 🎓 Studying Cybersecurity at the **University of Mines and Technology (UMaT)**, Ghana
-- 📜 Currently completing the **Google Cybersecurity Certificate** (2 of 9 courses done)
-- 🛡️ Focused on **Blue Team** security — SOC analysis, threat detection & incident response
-- ⚔️ Also exploring **Red Team** concepts — penetration testing & ethical hacking
+- 🎓 Final-year Cybersecurity student at the **University of Mines and Technology (UMaT)**, Ghana
+- 📜 Completing the **Google Cybersecurity Certificate** (2 of 9 courses done)
+- 🛡️ **Blue Team** focus: SOC analysis, threat detection and incident response
+- 🔑 Building skills in **Identity and Access Management (IAM)**: authentication, access control and the principle of least privilege
+- ⚔️ Exploring **Red Team** concepts to understand how attackers think
 - 🖥️ Daily driver: **Kali Linux**
-- 💻 Also building and securing real-world web applications with **Next.js**
+- 💻 Building and securing web applications with **Next.js**
 - 📍 Based in **Ghana, West Africa**
 
 ---
@@ -24,7 +24,7 @@
 | Course 3 | Connect and Protect: Networks and Network Security | 🔄 In Progress |
 | Course 4 | Tools of the Trade: Linux and SQL | ⏳ Upcoming |
 | Course 5 | Assets, Threats, and Vulnerabilities | ⏳ Upcoming |
-| Course 6 | Sound and Alarm: Detection and Response | ⏳ Upcoming |
+| Course 6 | Sound the Alarm: Detection and Response | ⏳ Upcoming |
 | Course 7 | Automate Cybersecurity Tasks with Python | ⏳ Upcoming |
 | Course 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⏳ Upcoming |
 | Course 9 | Google Cybersecurity Capstone | ⏳ Upcoming |
@@ -35,9 +35,11 @@
 
 - **Operating Systems:** Kali Linux, Ubuntu, Windows
 - **Security Tools:** Aircrack-ng, Ettercap, Wireshark, Nmap, Splunk, Chronicle
-- **Concepts:** Network Security, ARP Spoofing, SIEM, IAM, Incident Response, Log Analysis, Security Audits, Risk Management, Threat Correlation
-- **Frameworks:** NIST Cybersecurity Framework, CISSP Security Domains
-- **Currently Exploring:** Python for Cybersecurity, SQL for Security Analysis
+- **Security Operations:** SIEM, Log Analysis, Incident Response, Security Audits, Threat Correlation
+- **Identity and Access Management:** Authentication, Authorization, Access Control, Principle of Least Privilege
+- **Risk and Frameworks:** NIST Cybersecurity Framework, CISSP Security Domains, Risk Management
+- **Networking:** Network Security, ARP Spoofing
+- **Currently Learning:** Python for Cybersecurity, SQL for Security Analysis, IAM tools and practices
 
 ---
 
@@ -51,7 +53,7 @@
 
 ## 📂 Projects
 
-### 🛡️ RADAR — Real-Time Detection Across Email & IoT Line of Conmmunication 
+### 🛡️ RADAR — Real-Time Detection Across Email & IoT Line of Communication 
 *(Final Year Project — University of Mines and Technology, Ghana)*
 
 A centralised multi-vector threat detection framework that simultaneously monitors and protects both email inboxes and IoT devices under a single administration, with cross-domain correlation to detect multi-stage attacks.
