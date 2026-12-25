@@ -39,7 +39,19 @@
 - **Identity and Access Management:** Authentication, Authorization, Access Control, Principle of Least Privilege
 - **Risk and Frameworks:** NIST Cybersecurity Framework, CISSP Security Domains, Risk Management
 - **Networking:** Network Security, ARP Spoofing
-- **Currently Learning:** Python for Cybersecurity, SQL for Security Analysis, IAM tools and practices
+- **Currently Learning:** Python for Cybersecurity, SQL for Security Analysis, IAM fundamentals
+
+---
+
+## 🧭 Learning Roadmap
+
+| Stage | Focus | Status |
+|-------|-------|--------|
+| 1 | Google Cybersecurity Certificate | 🔄 In Progress |
+| 2 | CompTIA Security+ | ⏳ Planned |
+| 3 | Microsoft Identity and Access Management (Entra ID) | ⏳ Planned |
+
+**Career goal:** Entry-level SOC Analyst and IAM Analyst roles.
 
 ---
 
@@ -75,7 +87,7 @@ A centralised multi-vector threat detection framework that simultaneously monito
 - Unauthorized source detection
 
 **Cross-Domain Correlation Engine:**
-RADAR watches both email and IoT activity simultaneously and correlates events across both to detect multi-stage attacks — recognizing that attackers often use email as the entry point before moving laterally through IoT devices connected to an organization's network or cloud.
+RADAR monitors email and IoT activity simultaneously and correlates events across both to detect multi-stage attacks—recognizing that attackers often use email as the entry point before moving laterally through IoT devices connected to an organization's network or cloud.
 
 **AI Reasoning Layer:**
 The Anthropic Claude API powers RADAR's reasoning layer — handling novel phishing attempts that require human-like reasoning. Claude provides plain-language explanations of why a message was flagged, making threat findings accessible to non-technical users.
@@ -107,6 +119,7 @@ Wi-Fi penetration testing using Kali Linux — handshake capture, dictionary att
 📁 [View all certificates here](https://github.com/adamsjeffrey779-secureb4/certificates)
 
 ---
+
 
 ## 📫 Contact
 
